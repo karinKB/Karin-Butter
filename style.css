@@ -1,0 +1,158 @@
+:root {
+    --dark-paper: #dccf9f;
+    --medium-paper: #e6dbb9;
+    --light-paper: #f1e7d0;
+    --ink-color: #2f2f2f;
+    --font-kop: 3rem;
+    --font-subkop: 1.7rem;
+    --font-main: 1rem;
+    --extra-color: darkred;
+}
+
+body {
+    background-color: var(--dark-paper);
+    color: var(--ink-color);
+    font-family: 'Georgia', serif;
+    margin: 0;
+    padding: 0;
+    font-size: var(--font-main);
+}
+
+header {
+    padding: 40px 20px;
+    background-color: var(--dark-paper);
+    text-align: center;
+}
+
+.krantenkop {
+    border-bottom: 4px double var(--ink-color);
+    margin: 0 auto;
+    max-width: 800px;
+    padding-bottom: 10px;
+}
+
+h1 {
+    font-size: var(--font-kop);
+    margin: 0;
+    line-height: 1;
+    letter-spacing: -2px;
+    text-transform: uppercase;
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+    background-color: var(--medium-paper);
+    border-top: 1px solid var(--ink-color);
+    border-bottom: 2px solid black;
+    padding: 15px 0;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    list-style: none;
+    justify-content: center;
+    padding: 0;
+    margin: 0;
+    gap: 15px;
+    width: 100%;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--ink-color);
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+main {
+    background-color: var(--medium-paper);
+    padding: 30px;
+    border: 1px solid var(--ink-color);
+    max-width: 1000px;
+    margin: 20px auto;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    font-size: var(--font-subkop);
+    text-align: center;
+    margin: 20px 0;
+    line-height: 1.2;
+}
+
+.content-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+article p {
+    text-align: justify;
+    line-height: 1.6;
+}
+
+aside {
+    background-color: var(--light-paper);
+    padding: 15px;
+    border: 1px solid var(--ink-color);
+    align-self: start;
+    color: var(--extra-color);
+}
+
+.nieuws-feed {
+    list-style: none;
+    padding: 0;
+}
+
+.nieuws-feed li {
+    font-size: 0.85rem;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--ink-color);
+}
+
+.code-foto {
+    display: block;
+    margin: 20px auto;
+    max-width: 100%;
+    width: 250px;
+    height: auto;
+    border: 1px solid var(--ink-color);
+}
+
+.afsluiter {
+    text-align: center;
+    font-style: italic;
+    font-weight: bold;
+    margin-top: 40px;
+    border-top: 1px solid var(--ink-color);
+    padding-top: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid var(--ink-color);
+}
+
+.handtekening {
+    font-family: 'Brush Script MT', cursive;
+    font-style: italic;
+    font-size: 1.2rem;
+}
+
+@media (min-width: 768px) {
+    .content-container {
+        grid-template-columns: 2fr 1fr;
+        gap: 30px;
+    }
+
+    nav ul {
+        flex-direction: row;
+        gap: 180px;
+    }
+}
